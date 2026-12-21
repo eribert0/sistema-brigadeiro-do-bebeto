@@ -1,13 +1,13 @@
-# Sistema de Controle de Manutenção de Equipamentos de Academia
+# Sistema de Gestão de Vendas de Brigadeiros no Campus do IFRN
 
 ## 1. Contexto e Minimundo
-Este projeto visa resolver um problema comum em academias: o controle ineficiente de quebras e manutenções de aparelhos de musculação e aeróbicos (como esteiras, bicicletas e polias). Atualmente, quando um equipamento quebra, o aviso é feito de forma verbal ou informal, causando demora no conserto, falta de histórico sobre o desgaste das máquinas e riscos para a segurança dos alunos.
+Este projeto resolve os desafios reais da comercialização diária de brigadeiros artesanais (linhas Tradicional e Gourmet) no ambiente universitário e em pontos comerciais do trajeto até o campus. A operação funciona com produção terceirizada em parceria familiar, recebimento de lotes diários conforme a demanda da semana e vendas tanto à pronta entrega quanto sob encomenda.
 
-O sistema automatiza esse fluxo, registrando desde o momento em que a falha é identificada até a conclusão do reparo técnico, permitindo à gestão acompanhar quais aparelhos dão mais problemas e o custo das manutenções.
+O sistema centraliza o controle de estoque diário, o registro de vendas avulsas e em caixinhas (fechadas ou mistas), o acompanhamento de encomendas e pagamentos pendentes ("fiado"), o acerto diário com a produção e as despesas com embalagens, permitindo extrair relatórios gerenciais de desempenho por dia, semana e mês.
 
 ## 2. Regras de Negócio e Processos
-1. **Identificação do problema:** Qualquer funcionário da academia (professor, recepcionista, gestor) que perceba uma falha em um equipamento, seja por observação própria ou por relato de um aluno, registra um **Alerta** no sistema, informando o equipamento afetado e descrevendo a falha.
-2. **Triagem do alerta:** O gestor analisa os alertas pendentes e decide se o problema exige intervenção técnica. Se o alerta for improcedente (ex.: aparelho apenas desregulado, alerta duplicado), ele é encerrado sem gerar OS. Se houver risco aos alunos, o gestor interdita o equipamento imediatamente.
-3. **Abertura da Ordem de Serviço (OS):** Para alertas procedentes, o gestor abre uma OS vinculada ao alerta que a originou e ao equipamento, registrando a data de abertura. Um mesmo equipamento pode ter vários alertas sobre a mesma falha, e todos eles podem ser atendidos por uma única OS.
-4. **Execução técnica:** A OS é atribuída a um técnico responsável. Durante o conserto, ele pode utilizar uma ou mais peças de reposição, registrando a quantidade de cada uma.
-5. **Fechamento:** Após o reparo, o técnico encerra a OS (data de fechamento). O sistema dá baixa no estoque das peças utilizadas, calcula o custo total da OS e o gestor libera o equipamento para uso.
+1. **Catálogo de Sabores e Categorias:** Os brigadeiros são divididos em duas categorias: **Tradicional** (Chocolate, Coco/Beijinho, Ninho com Chocoball, Bem-casado, Moranguinho e Napolitano) e **Gourmet** (Ferrero Rocher e Surpresa de Uva).
+2. **Lotes Diários:** A quantidade solicitada à produção varia conforme o dia da semana (com maior volume às quartas e sextas-feiras). Os brigadeiros que sobram ao final de um turno são refrigerados e somados ao lote do dia seguinte.
+3. **Acerto Diário e Embalagens:** Os brigadeiros prontos são retirados pela manhã e o acerto financeiro com a produção é realizado ao final do dia, após as vendas. As compras de embalagens (caixinhas plásticas para 4 unidades) são registradas separadamente para compor o controle de saídas.
+4. **Vendas, Caixinhas e Descontos:** O cliente pode comprar unidades avulsas ou montar caixinhas de 4 unidades (inclusive mistas, somando o valor de cada sabor). Em compras maiores (a partir de 3 caixinhas), pode ser aplicado desconto promocional nos sabores gourmet.
+5. **Clientes, Encomendas e Pagamentos:** As formas de pagamento aceitas são Pix, Dinheiro, Cartão por aproximação. Compradores pontuais no campus são registrados sob um perfil genérico (*Cliente Avulso*), enquanto clientes de encomendas (professores e pontos do trajeto como barbearia e posto de gasolina) ou vendas a prazo possuem cadastro nominal com turma ou referência de local.
