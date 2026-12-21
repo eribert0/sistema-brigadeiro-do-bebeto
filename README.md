@@ -3,7 +3,7 @@
 ## 1. Contexto e Minimundo
 Este projeto resolve os desafios reais da comercialização diária de brigadeiros artesanais (linhas Tradicional e Gourmet) no ambiente universitário e em pontos comerciais do trajeto até o campus. A operação funciona com produção terceirizada em parceria familiar, recebimento de lotes diários conforme a demanda da semana e vendas tanto à pronta entrega quanto sob encomenda.
 
-O sistema centraliza o controle de estoque diário, o registro de vendas avulsas e em caixinhas (fechadas ou mistas), o acompanhamento de encomendas e pagamentos pendentes ("fiado"), o acerto diário com a produção e as despesas com embalagens, permitindo extrair relatórios gerenciais de desempenho por dia, semana e mês.
+O sistema centraliza o controle de estoque diário, o registro de vendas avulsas e em caixinhas (fechadas ou mistas), o acompanhamento de encomendas e pagamentos pendentes, o acerto diário com a produção e as despesas com embalagens, permitindo extrair relatórios gerenciais de desempenho por dia, semana e mês.
 
 ## 2. Regras de Negócio e Processos
 1. **Catálogo de Sabores e Categorias:** Os brigadeiros são divididos em duas categorias: **Tradicional** (Chocolate, Coco/Beijinho, Ninho com Chocoball, Bem-casado, Moranguinho e Napolitano) e **Gourmet** (Ferrero Rocher e Surpresa de Uva).
