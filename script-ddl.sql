@@ -7,21 +7,17 @@ DROP DATABASE IF EXISTS brigadeiro_bebeto;
 CREATE DATABASE brigadeiro_bebeto CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE brigadeiro_bebeto;
 
--- ---------------------------------------------------------------------
--- ESTRUTURA INICIAL (LANÇAMENTO EM PRODUÇÃO)
--- ---------------------------------------------------------------------
-
 CREATE TABLE Cliente (
     id_cliente       INT AUTO_INCREMENT PRIMARY KEY,
     nome             VARCHAR(100) NOT NULL,
     telefone         VARCHAR(20)  NULL,
-    referencia_local VARCHAR(50)  NOT NULL -- Turma, departamento ou ponto do trajeto
+    referencia_local VARCHAR(50)  NOT NULL 
 );
 
 CREATE TABLE Produto (
     id_produto     INT AUTO_INCREMENT PRIMARY KEY,
     nome_sabor     VARCHAR(100)  NOT NULL,
-    categoria      VARCHAR(20)   NOT NULL, -- Tradicional ou Gourmet
+    categoria      VARCHAR(20)   NOT NULL,
     preco_venda    DECIMAL(10,2) NOT NULL,
     custo_unitario DECIMAL(10,2) NOT NULL,
     estoque_atual  INT           NOT NULL DEFAULT 0
@@ -33,7 +29,7 @@ CREATE TABLE Lote_Diario (
     qtd_pedida_producao   INT           NOT NULL,
     qtd_sobra_anterior    INT           NOT NULL DEFAULT 0,
     valor_acerto_producao DECIMAL(10,2) NOT NULL,
-    status_acerto         VARCHAR(20)   NOT NULL DEFAULT 'Pendente' -- Pendente ou Pago
+    status_acerto         VARCHAR(20)   NOT NULL DEFAULT 'Pendente' 
 );
 
 CREATE TABLE Despesa_Embalagem (
@@ -48,9 +44,9 @@ CREATE TABLE Despesa_Embalagem (
 CREATE TABLE Venda (
     id_venda         INT AUTO_INCREMENT PRIMARY KEY,
     data_hora        DATETIME      NOT NULL,
-    tipo_venda       VARCHAR(20)   NOT NULL DEFAULT 'Pronta Entrega', -- Pronta Entrega ou Encomenda
-    forma_pagamento  VARCHAR(20)   NOT NULL, -- Pix, Dinheiro, Cartao, Fiado
-    status_pagamento VARCHAR(20)   NOT NULL DEFAULT 'Pago', -- Pago, Pendente, Cancelado
+    tipo_venda       VARCHAR(20)   NOT NULL DEFAULT 'Pronta Entrega', 
+    forma_pagamento  VARCHAR(20)   NOT NULL, 
+    status_pagamento VARCHAR(20)   NOT NULL DEFAULT 'Pago', 
     valor_total      DECIMAL(10,2) NOT NULL,
     id_cliente       INT           NOT NULL,
     FOREIGN KEY (id_cliente) REFERENCES Cliente (id_cliente)
