@@ -1,4 +1,4 @@
-# Sistema de Gestão de Vendas de Brigadeiros no Campus do IFRN
+# Sistema de Gestão de Vendas Brigadeiro do Bebeto
 
 ## 1. Contexto e Minimundo
 Este projeto resolve os desafios reais da comercialização diária de brigadeiros artesanais (linhas Tradicional e Gourmet) no ambiente universitário e em pontos comerciais do trajeto até o campus. A operação funciona com produção terceirizada em parceria familiar, recebimento de lotes diários conforme a demanda da semana e vendas tanto à pronta entrega quanto sob encomenda.
