@@ -92,7 +92,7 @@ INNER JOIN Cliente c ON c.id_cliente = v.id_cliente
 INNER JOIN Item_Venda iv ON iv.id_venda = v.id_venda
 INNER JOIN Produto p ON p.id_produto = iv.id_produto
 ORDER BY v.data_hora DESC, subtotal_item DESC;
--- Resultado esperado (após saneamento):
+-- Resultado encontrado (após saneamento):
 -- | id_venda | data_hora           | cliente                  | tipo_venda     | sabor                              | categoria   | quantidade | subtotal_item |
 -- | 7        | 2026-10-16 18:00:00 | Cliente Avulso           | Pronta Entrega | Ninho com Chocoball                | Tradicional | 3          | 7.50          |
 -- | 7        | 2026-10-16 18:00:00 | Cliente Avulso           | Pronta Entrega | Surpresa de Uva                    | Gourmet     | 1          | 3.00          |
@@ -124,7 +124,7 @@ LEFT JOIN Venda v ON v.id_cliente = c.id_cliente
 LEFT JOIN Item_Venda iv ON iv.id_venda = v.id_venda
 WHERE v.id_venda IS NULL
 ORDER BY c.nome ASC;
--- Resultado esperado:
+-- Resultado encontrado:
 -- | id_cliente | nome             | referencia_local           | ativo |
 -- | 6          | Beatriz Mendes   | Concluinte - Administracao | 0     |
 -- | 7          | Profa. Ana Paula | Docente - Engenharia       | 1     |
@@ -147,7 +147,7 @@ INNER JOIN Item_Venda iv ON iv.id_produto = p.id_produto
 INNER JOIN Venda v ON v.id_venda = iv.id_venda
 GROUP BY p.id_produto, p.nome_sabor, p.categoria
 ORDER BY faturamento_bruto DESC;
--- Resultado esperado:
+-- Resultado encontrado:
 -- | nome_sabor                         | categoria   | qtd_vendas | total_unidades | faturamento_bruto | lucro_bruto_estimado | media_un_por_venda |
 -- | Brigadeiro Tradicional (Chocolate) | Tradicional | 3          | 12             | 30.00             | 12.00                | 4.00               |
 -- | Ferrero Rocher                     | Gourmet     | 3          | 7              | 21.00             | 10.50                | 2.33               |
