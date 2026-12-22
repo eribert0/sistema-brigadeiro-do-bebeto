@@ -49,7 +49,7 @@ O sistema centraliza o controle de estoque diário, o registro de vendas avulsas
 
 ## 4. Diagrama Entidade-Relacionamento (DER) - Modelo Conceitual
 
-<img width="2800" height="1650" alt="diagrama_der" src="https://github.com/user-attachments/assets/88b208db-b899-4b6f-8686-3be6a57b82cd" />
+<img width="3320" height="1600" alt="diagrama_der" src="https://github.com/user-attachments/assets/ce4ed70a-61d8-4daa-a563-471dd53c70d6" />
 
 ## 5. Diagrama Entidade-Relacionamento - Modelo Lógico
 
