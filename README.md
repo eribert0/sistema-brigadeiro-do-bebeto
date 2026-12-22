@@ -49,11 +49,11 @@ O sistema centraliza o controle de estoque diário, o registro de vendas avulsas
 
 ## 4. Diagrama Entidade-Relacionamento (DER) - Modelo Conceitual
 
-COLE_AQUI_diagrama_der.png
+<img width="2800" height="1650" alt="diagrama_der" src="https://github.com/user-attachments/assets/88b208db-b899-4b6f-8686-3be6a57b82cd" />
 
 ## 5. Diagrama Entidade-Relacionamento - Modelo Lógico
 
-COLE_AQUI_modelo_logico.png
+<img width="1600" height="900" alt="modelo_logico" src="https://github.com/user-attachments/assets/324d8bc3-36ee-4c03-a4d6-dd23ce6b7523" />
 
 ## 6. Scripts e Ordem de Execução (MySQL)
 
